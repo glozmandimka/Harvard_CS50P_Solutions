@@ -1,6 +1,6 @@
 # Bank
 
-A program in which the user can create accounts with a username and password for secure
+The program in which the user can create accounts with a username and password for secure
 access to their balance, as well as for the ability to transfer funds to other users. The program
 interacts with `users.csv` to authenticate users.
 
