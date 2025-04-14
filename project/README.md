@@ -4,7 +4,7 @@ The program in which the user can create accounts with a username and password f
 access to their balance, as well as for the ability to transfer funds to other users. The program
 interacts with `users.csv` to authenticate users.
 
-[Video Demo](https://www.youtube.com/) <--- !!!Надо вставить ссылку на мое видео!!!
+[Video Demo](https://youtu.be/VPIM5qdeGy8)
 
 ### **Project structure:**
 
